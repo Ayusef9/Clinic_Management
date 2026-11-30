@@ -8,6 +8,8 @@ import { DoctorsModule } from './doctors/doctors.module.js';
 import { DepartmentsModule } from './departments/departments.module.js';
 import { AppointmentsModule } from './appointments/appointments.module.js';
 import { MedicalRecordsModule } from './medical_records/medical_records.module.js';
+import { BillsModule } from './bills/bills.module.js';
+import { PaymentsModule } from './payments/payments.module.js';
 
 @Module({
   imports: [
@@ -34,6 +36,8 @@ import { MedicalRecordsModule } from './medical_records/medical_records.module.j
     DepartmentsModule,
     AppointmentsModule,
     MedicalRecordsModule,
+    BillsModule,
+    PaymentsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
