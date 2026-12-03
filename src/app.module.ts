@@ -10,6 +10,10 @@ import { AppointmentsModule } from './appointments/appointments.module.js';
 import { MedicalRecordsModule } from './medical_records/medical_records.module.js';
 import { BillsModule } from './bills/bills.module.js';
 import { PaymentsModule } from './payments/payments.module.js';
+import { UserModule } from './user/user.module.js';
+import { RolesModule } from './roles/roles.module.js';
+import { PermissionsModule } from './permissions/permissions.module.js';
+import { AuthModule } from './auth/auth.module.js';
 
 @Module({
   imports: [
@@ -38,6 +42,10 @@ import { PaymentsModule } from './payments/payments.module.js';
     MedicalRecordsModule,
     BillsModule,
     PaymentsModule,
+    UserModule,
+    RolesModule,
+    PermissionsModule,
+    AuthModule,
   ],
   controllers: [AppController],
   providers: [AppService],
